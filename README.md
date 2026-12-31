@@ -1,88 +1,28 @@
-<h1 align="left">Hi👋! My name is Mehul Parekh </h1>
-<h3 align="left">I'm a Software Developer, from Boston</h3>
+<h1 align="left">Hi 👋 I'm Mehul Parekh</h1>
+<h3 align="left">Software engineer at Meta, on Instagram Interactive Media</h3>
 
-<div>
-  
-- 💻 **Full-stack wizard** with a knack for building fast, scalable web apps and microservices. From **Next.js** to **Spring Boot**, I love turning complex problems into clean, efficient solutions, improving performance, and reliability across the board.
+I'm a product-oriented engineer who uses AI to take ideas from **0 to 1** and **1 to 100**: building fast, measuring what matters, and shipping things people actually use.
 
-- 🧑‍🏫 **Mentor and guide at heart**—I’m helping the next generation of developers build full-stack apps, instilling Agile values and a growth mindset while watching them level up in real-time. It’s all about empowering others and seeing the impact.
+- 📱 **Now:** interactive units across Instagram Feed, Stories and Reels, on iOS (Swift, Objective-C) and the server
+- 🤖 **AI tooling:** agent harnesses, cross-model review and an on-call agent. My workflow is in [How I used AI this year](https://mehulparekh.vercel.app/blog/how-i-used-ai-this-year)
+- 💼 **Before:** software engineer intern at Meta, co-op at Curriculum Associates
+- 🎓 **MS in Computer Science**, Northeastern University, December 2025
 
-- 🤝 **Problem-solver with a passion for teamwork**—whether it’s streamlining communication across teams or scaling distributed systems on AWS, I thrive in collaborative environments that turn big ideas into reality.
+### Projects
 
-- 📚 **Always learning**—currently diving deep into **Spring Boot** and **Distributed Systems**, crafting resilient, scalable services that tackle the challenges of modern software development head-on. I love solving hard problems and learning something new every day.
+| Project | What it is | Built with |
+|---|---|---|
+| [**m3code**](https://github.com/Mehulparekh144/m3code) | One window for coding agents like Claude Code, Codex and OpenCode, with chats, diffs, files and a terminal for each project. In progress: a chief that plans the work and runs a team of agents. Unofficial fork of [T3 Code](https://github.com/pingdotgg/t3code). | TypeScript |
+| [**Vein**](https://github.com/Mehulparekh144/vein) · [site](https://getvein.pages.dev/) | A browser for Mac that you make your own. Vertical tabs, spaces, split view and a command bar. | JavaScript, Objective-C, Chromium |
+| [**LocalFlags**](https://github.com/Mehulparekh144/localflags) · [npm](https://www.npmjs.com/package/localflags) | Feature flags for Next.js that live in your own database, with a dashboard, percentage rollouts and user targeting. | TypeScript, Next.js, Prisma |
+| [**Strata**](https://github.com/Mehulparekh144/strata) | A key-value store with Redis-like strings, lists and JSON documents over gRPC. | Go, gRPC, Pebble |
+| [**Haru**](https://github.com/Mehulparekh144/haru) · [site](https://bloomwithharu.vercel.app/) | A habit app that asks for proof of each check-in, and uses AI to check it. | Next.js, PostgreSQL, Prisma |
+| [**go-snake**](https://github.com/Mehulparekh144/go-snake) | Snake in the terminal, for Linux, macOS and Windows. | Go |
 
-- 🚀 **Proud creator** of projects like **Gather Chat** and **Stock Portfolio Manager**, where I’ve implemented real-time messaging, optimized APIs, and automated CI/CD pipelines—speeding up launches and delivering value faster.  
-</div>
-
-###
-
-###
-
-<img align="right" height="150" src="https://octodex.github.com/images/NUX_Octodex.gif"  />
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="30" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="30" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="30" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="30" alt="jest logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" height="30" alt="apachekafka logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="30" alt="redis logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="30" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="30" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="30" alt="tensorflow logo"  />
-</div>
-
-###
+### Contact
 
 <div align="left">
-  <a href="mailto:mehulparekh@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/mehulparekh1/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
+  <a href="https://mehulparekh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7c6af7?style=for-the-badge" height="35" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mehulparekh1/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" height="35" alt="LinkedIn" /></a>
+  <a href="mailto:mehulparekh144@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge" height="35" alt="Email" /></a>
 </div>
-
-###
-
-
